@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500">
+  <!-- Ilustração provisória do protótipo (ART-12). Original, sem texto. -->
+  <defs>
+    <linearGradient id="door" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9d6cf"/>
+      <stop offset="1" stop-color="#7d7a74"/>
+    </linearGradient>
+    <radialGradient id="spill" cx="50%" cy="100%" r="70%">
+      <stop offset="0" stop-color="#bdb9b0" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="haze">
+      <feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="3" seed="2"/>
+      <feColorMatrix values="0 0 0 0 .8  0 0 0 0 .8  0 0 0 0 .78  0 0 0 .5 -.2"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .12 0"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+  <rect width="640" height="500" fill="#0c0c0c"/>
+  <rect x="0" y="0" width="640" height="500" fill="#161616"/>
+  <polygon points="250,60 390,60 390,420 250,420" fill="url(#door)"/>
+  <polygon points="250,420 390,420 520,500 120,500" fill="url(#spill)"/>
+  <g filter="url(#soft)" fill="#050505">
+    <ellipse cx="320" cy="150" rx="17" ry="21"/>
+    <path d="M296 176c-14 10-20 40-22 96l-6 148h104l-6-148c-2-56-8-86-22-96-10-7-38-7-48 0z"/>
+    <path d="M287 210c-10 40-14 90-30 140l8 4c16-46 22-94 28-136z"/>
+    <path d="M353 210c10 40 14 90 30 140l-8 4c-16-46-22-94-28-136z"/>
+  </g>
+  <polygon points="280,420 360,420 420,500 220,500" fill="#050505" opacity=".85" filter="url(#soft)"/>
+  <rect width="640" height="500" filter="url(#haze)" opacity=".6"/>
+  <rect width="640" height="500" fill="url(#spill)" opacity=".2"/>
+  <rect width="640" height="500" filter="url(#grain)"/>
+</svg>

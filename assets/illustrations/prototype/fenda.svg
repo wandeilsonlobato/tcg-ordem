@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500">
+  <!-- Ilustração provisória do protótipo (ART-12). Original, sem texto. -->
+  <defs>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff9a8a"/>
+      <stop offset=".25" stop-color="#c2303c"/>
+      <stop offset=".7" stop-color="#4a0a12"/>
+      <stop offset="1" stop-color="#120305" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="mist">
+      <feTurbulence type="fractalNoise" baseFrequency=".008 .018" numOctaves="4" seed="11"/>
+      <feColorMatrix values="0 0 0 0 .55  0 0 0 0 .08  0 0 0 0 .12  0 0 0 .9 -.25"/>
+    </filter>
+    <filter id="warp">
+      <feTurbulence type="turbulence" baseFrequency=".02 .004" numOctaves="2" seed="5"/>
+      <feDisplacementMap in="SourceGraphic" scale="26"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="1"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .1 0"/>
+    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <rect width="640" height="500" fill="#0a0204"/>
+  <rect width="640" height="500" filter="url(#mist)"/>
+  <ellipse cx="320" cy="250" rx="150" ry="230" fill="url(#core)" filter="url(#blur)"/>
+  <path d="M320 20 L334 140 L312 230 L340 320 L318 480 L306 330 L298 240 L322 150 Z" fill="#ffd1c4" filter="url(#warp)"/>
+  <g stroke="#6e0f19" stroke-width="3" opacity=".8" filter="url(#warp)">
+    <line x1="120" y1="0" x2="128" y2="170"/>
+    <line x1="170" y1="0" x2="166" y2="96"/>
+    <line x1="470" y1="0" x2="476" y2="210"/>
+    <line x1="530" y1="0" x2="524" y2="120"/>
+    <line x1="560" y1="0" x2="566" y2="70"/>
+  </g>
+  <rect width="640" height="500" fill="#000" opacity=".15"/>
+  <rect width="640" height="500" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,98 @@
+/*
+ * ORDEM TCG — Design tokens
+ * Fonte: docs/IDENTIDADE-VISUAL.md (IV-03, IV-04). Valores aprovados em 2026-12-14.
+ * Nunca use cores ou fontes soltas nos componentes: use estes tokens.
+ */
+
+:root {
+  /* ── Interface (aprovado) ───────────────────────────── */
+  --color-bg: #0b0d12;
+  --color-surface: #171c25;
+  --color-surface-elevated: #202733;
+  --color-border: #303744;
+  --color-text-primary: #e8e8e5;
+  --color-text-secondary: #9299a5;
+
+  /* Derivados (para estados e camadas) */
+  --color-bg-deep: #07080c;
+  --color-border-strong: #4a5363;
+  --color-text-muted: #6b7280;
+  --color-overlay: rgb(7 8 12 / 0.72);
+  --color-focus: #e8e8e5;
+  --color-alert: #c9473f;
+
+  /* ── Elementos (aprovado) ───────────────────────────── */
+  --element-sangue: #8f202b;
+  --element-morte: #5a536f;
+  --element-conhecimento: #d1b878;
+  --element-energia: #267fad;
+  --element-medo: #292929;
+
+  /* ── Raridades (em avaliação — IV-11) ───────────────── */
+  --rarity-comum: #9299a5;
+  --rarity-incomum: #c4ccd8;
+  --rarity-rara: #7fb6d6;
+  --rarity-epica: #a68ad9;
+  --rarity-lendaria: #e6c873;
+
+  /* ── Tipografia (aprovado) ──────────────────────────── */
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.5rem;
+  --text-3xl: clamp(2.75rem, 6vw, 4.75rem);
+
+  --tracking-display: 0.02em;
+  --tracking-label: 0.14em;
+
+  /* ── Espaço ─────────────────────────────────────────── */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  /* ── Forma ──────────────────────────────────────────── */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-card: 3.2%; /* relativo ao tamanho da carta */
+  --border-hairline: 1px solid var(--color-border);
+
+  /* ── Profundidade ───────────────────────────────────── */
+  --shadow-panel: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 12px 32px rgb(0 0 0 / 0.35);
+  --shadow-card: 0 2px 4px rgb(0 0 0 / 0.5), 0 18px 40px rgb(0 0 0 / 0.45);
+  --shadow-card-lift: 0 4px 8px rgb(0 0 0 / 0.5), 0 30px 70px rgb(0 0 0 / 0.6);
+
+  /* ── Carta ──────────────────────────────────────────── */
+  --card-ratio: 63 / 88; /* ART-05, em avaliação */
+
+  /* ── Movimento (ART-11) ─────────────────────────────── */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-nav: 180ms;      /* navegação: discreto */
+  --duration-inspect: 420ms;  /* inspeção */
+  --duration-cinematic: 900ms; /* eventos especiais */
+
+  /* ── Layout ─────────────────────────────────────────── */
+  --rail-width: 88px;
+  --topbar-height: 56px;
+  --tabbar-height: 64px;
+  --content-max: 1360px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-nav: 0ms;
+    --duration-inspect: 0ms;
+    --duration-cinematic: 0ms;
+  }
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500">
+  <!-- Ilustração provisória do protótipo (ART-12). Original, sem texto. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0c12"/>
+      <stop offset="1" stop-color="#1a1f2a"/>
+    </linearGradient>
+    <radialGradient id="red" cx="70%" cy="62%" r="30%">
+      <stop offset="0" stop-color="#ff4b4b" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff4b4b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="12"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .12 0"/>
+    </filter>
+    <filter id="rain">
+      <feTurbulence type="fractalNoise" baseFrequency=".9 .02" numOctaves="1" seed="4"/>
+      <feColorMatrix values="0 0 0 0 .7  0 0 0 0 .75  0 0 0 0 .8  0 0 0 .6 -.35"/>
+    </filter>
+  </defs>
+  <rect width="640" height="500" fill="#050608"/>
+  <rect x="90" y="50" width="460" height="360" fill="url(#sky)"/>
+  <g fill="#0b0d12">
+    <rect x="90" y="250" width="70" height="160"/><rect x="170" y="210" width="50" height="200"/>
+    <rect x="230" y="280" width="90" height="130"/><rect x="330" y="230" width="60" height="180"/>
+    <rect x="400" y="190" width="80" height="220"/><rect x="490" y="260" width="60" height="150"/>
+  </g>
+  <g fill="#3a4152" opacity=".8">
+    <rect x="180" y="230" width="6" height="8"/><rect x="345" y="250" width="6" height="8"/>
+    <rect x="420" y="214" width="6" height="8"/><rect x="250" y="300" width="6" height="8"/>
+  </g>
+  <rect x="452" y="300" width="8" height="10" fill="#ff5a5a"/>
+  <rect x="90" y="50" width="460" height="360" fill="url(#red)"/>
+  <rect x="90" y="50" width="460" height="360" filter="url(#rain)"/>
+  <g fill="#111419">
+    <rect x="90" y="50" width="460" height="9"/><rect x="90" y="84" width="460" height="9"/>
+    <rect x="90" y="118" width="460" height="9"/><rect x="90" y="152" width="460" height="9"/>
+    <rect x="90" y="186" width="460" height="9"/>
+  </g>
+  <path d="M90 50h460v360H90Z M60 20v460h520V20Z" fill="#090a0d" fill-rule="evenodd"/>
+  <rect x="60" y="410" width="520" height="18" fill="#14171d"/>
+  <rect width="640" height="500" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,38 @@
+/*
+ * Tratamento visual por raridade — aplicado por [data-rarity].
+ * Raridades aprovadas (GDD-06 / REG-22). Tratamentos: IV-11, em avaliação.
+ * --foil-strength: 0 = sem foil; 1 = máximo. --foil-scope: área coberta pelo foil.
+ */
+
+[data-rarity] {
+  --rarity-color: var(--rarity-comum);
+  --foil-strength: 0;
+  --frame-metal: var(--color-border);
+}
+
+[data-rarity='comum'] {
+  --rarity-color: var(--rarity-comum);
+}
+
+[data-rarity='incomum'] {
+  --rarity-color: var(--rarity-incomum);
+  --frame-metal: #5d6675;
+}
+
+[data-rarity='rara'] {
+  --rarity-color: var(--rarity-rara);
+  --frame-metal: #4f7890;
+  --foil-strength: 0.35;
+}
+
+[data-rarity='epica'] {
+  --rarity-color: var(--rarity-epica);
+  --frame-metal: #6c5a93;
+  --foil-strength: 0.6;
+}
+
+[data-rarity='lendaria'] {
+  --rarity-color: var(--rarity-lendaria);
+  --frame-metal: #b39549;
+  --foil-strength: 0.9;
+}

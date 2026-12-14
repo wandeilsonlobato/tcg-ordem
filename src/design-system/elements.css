@@ -1,0 +1,66 @@
+/*
+ * Tratamento visual por elemento — aplicado por [data-element] em qualquer componente.
+ * Cada elemento define: cor de acento, cor legível sobre fundo escuro, brilho e textura própria.
+ * Texturas e desenhos: IV-05, em avaliação.
+ */
+
+[data-element] {
+  --el-accent: var(--color-border-strong);
+  --el-ink: var(--color-text-primary);
+  --el-glow: transparent;
+  --el-texture: none;
+  --el-texture-size: auto;
+}
+
+/* Sangue — veios verticais, vermelho profundo */
+[data-element='sangue'] {
+  --el-accent: var(--element-sangue);
+  --el-ink: #e0717b;
+  --el-glow: rgb(143 32 43 / 0.55);
+  --el-texture:
+    repeating-linear-gradient(92deg, rgb(143 32 43 / 0.18) 0 1px, transparent 1px 7px),
+    radial-gradient(120% 60% at 50% 0%, rgb(143 32 43 / 0.35), transparent 70%);
+}
+
+/* Morte — anéis concêntricos, violeta acinzentado */
+[data-element='morte'] {
+  --el-accent: var(--element-morte);
+  --el-ink: #a9a1c4;
+  --el-glow: rgb(90 83 111 / 0.6);
+  --el-texture:
+    repeating-radial-gradient(circle at 50% 115%, rgb(169 161 196 / 0.09) 0 1px, transparent 1px 9px),
+    radial-gradient(120% 70% at 50% 100%, rgb(90 83 111 / 0.4), transparent 70%);
+}
+
+/* Conhecimento — grade gravada, dourado */
+[data-element='conhecimento'] {
+  --el-accent: var(--element-conhecimento);
+  --el-ink: #e6d29e;
+  --el-glow: rgb(209 184 120 / 0.4);
+  --el-texture:
+    linear-gradient(rgb(209 184 120 / 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(209 184 120 / 0.08) 1px, transparent 1px),
+    radial-gradient(100% 60% at 50% 0%, rgb(209 184 120 / 0.2), transparent 70%);
+  --el-texture-size: 12px 12px, 12px 12px, auto;
+}
+
+/* Energia — linhas de varredura, azul elétrico */
+[data-element='energia'] {
+  --el-accent: var(--element-energia);
+  --el-ink: #6dbbe3;
+  --el-glow: rgb(38 127 173 / 0.55);
+  --el-texture:
+    repeating-linear-gradient(0deg, rgb(109 187 227 / 0.09) 0 1px, transparent 1px 4px),
+    linear-gradient(115deg, transparent 40%, rgb(38 127 173 / 0.25) 50%, transparent 60%);
+}
+
+/* Medo — ruído estático e vinheta; contraste por borda clara, não pela cor */
+[data-element='medo'] {
+  --el-accent: #4a4a48;
+  --el-ink: #c9c9c4;
+  --el-glow: rgb(0 0 0 / 0.8);
+  --el-texture:
+    repeating-conic-gradient(rgb(255 255 255 / 0.035) 0 25%, transparent 0 50%),
+    radial-gradient(90% 80% at 50% 50%, transparent 40%, rgb(0 0 0 / 0.7));
+  --el-texture-size: 3px 3px, auto;
+}

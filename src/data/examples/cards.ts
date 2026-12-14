@@ -1,0 +1,172 @@
+/**
+ * ⚠️ EXEMPLO — NÃO OFICIAL.
+ * Cartas fictícias para o protótipo visual (Fase 3A). Não são cartas do jogo e não ficam em cards/.
+ * Nomes e textos são originais; não usam personagens do universo de inspiração (GDD-02).
+ * ATK/DEF são números de exemplo; textos de efeito não têm valor de regra (GDD-12).
+ */
+import type { Card } from '../types';
+
+export const EXAMPLE_COLLECTION = { code: 'PRT', name: 'Protótipo — Arquivo Zero', total: 30 } as const;
+
+const EFFECT_PLACEHOLDER = {
+  label: 'Efeito',
+  text: 'Espaço reservado para o texto de efeito. Exemplo visual, sem valor de regra.',
+};
+
+const base = { collection: EXAMPLE_COLLECTION.code, isExample: true, artistCredit: 'Ilustração provisória' } as const;
+
+export const EXAMPLE_CARDS: Card[] = [
+  {
+    ...base,
+    id: 'PRT-001',
+    number: 1,
+    name: 'Helena Vasques',
+    category: 'agent',
+    element: 'conhecimento',
+    rarity: 'rara',
+    artwork: 'prototype/arquivo.svg',
+    stats: { atk: 3, def: 5 },
+    effects: [EFFECT_PLACEHOLDER],
+    narrative: 'Leu o relatório três vezes. Na terceira, o relatório leu de volta.',
+  },
+  {
+    ...base,
+    id: 'PRT-002',
+    number: 2,
+    name: 'Marina Okafor, Perita',
+    category: 'agent',
+    element: 'sangue',
+    rarity: 'incomum',
+    artwork: 'prototype/silhueta.svg',
+    stats: { atk: 3, def: 3 },
+    effects: [EFFECT_PLACEHOLDER],
+    narrative: 'Toda cena de crime conta uma história. Algumas ainda estão sendo escritas.',
+  },
+  {
+    ...base,
+    id: 'PRT-004',
+    number: 4,
+    name: 'Otávio Brandt, Sentinela',
+    category: 'agent',
+    element: 'energia',
+    rarity: 'comum',
+    artwork: 'prototype/corredor.svg',
+    stats: { atk: 4, def: 3 },
+    effects: [EFFECT_PLACEHOLDER],
+    narrative: 'Turno da noite. Corredor 3. As luzes piscam no mesmo ritmo há quarenta minutos.',
+  },
+  {
+    ...base,
+    id: 'PRT-007',
+    number: 7,
+    name: 'O Visitante da Ala 9',
+    category: 'creature',
+    element: 'medo',
+    rarity: 'lendaria',
+    artwork: 'prototype/silhueta.svg',
+    stats: { atk: 7, def: 6 },
+    effects: [EFFECT_PLACEHOLDER, { label: 'Efeito', text: 'Segundo bloco de efeito, para testar cartas com mais texto.' }],
+    narrative: 'Não bata. Ele já sabe que você está aí.',
+  },
+  {
+    ...base,
+    id: 'PRT-009',
+    number: 9,
+    name: 'Fenda Carmesim',
+    category: 'creature',
+    element: 'sangue',
+    rarity: 'epica',
+    artwork: 'prototype/fenda.svg',
+    stats: { atk: 6, def: 4 },
+    effects: [EFFECT_PLACEHOLDER],
+    narrative: 'O laudo diz "rachadura na parede". O laudo foi escrito do lado de dentro.',
+  },
+  {
+    ...base,
+    id: 'PRT-012',
+    number: 12,
+    name: 'Eco Sem Corpo',
+    category: 'creature',
+    element: 'morte',
+    rarity: 'incomum',
+    artwork: 'prototype/aneis.svg',
+    stats: { atk: 2, def: 4 },
+    effects: [EFFECT_PLACEHOLDER],
+    narrative: 'A gravação tem onze minutos. A sala ficou vazia por dez.',
+  },
+  {
+    ...base,
+    id: 'PRT-015',
+    number: 15,
+    name: 'Selo de Contenção',
+    category: 'ritual',
+    element: 'morte',
+    rarity: 'rara',
+    artwork: 'prototype/aneis.svg',
+    effects: [EFFECT_PLACEHOLDER],
+    narrative: 'Desenhe o círculo inteiro. Sempre o círculo inteiro.',
+  },
+  {
+    ...base,
+    id: 'PRT-018',
+    number: 18,
+    name: 'Lanterna de Campo Mk II',
+    category: 'equipment',
+    element: 'energia',
+    rarity: 'comum',
+    artwork: 'prototype/lanterna.svg',
+    effects: [EFFECT_PLACEHOLDER],
+    narrative: 'Bateria para seis horas. Coragem para bem menos.',
+  },
+  {
+    ...base,
+    id: 'PRT-021',
+    number: 21,
+    name: 'Blecaute na Ala Leste',
+    category: 'event',
+    element: 'medo',
+    rarity: 'incomum',
+    artwork: 'prototype/blecaute.svg',
+    effects: [EFFECT_PLACEHOLDER],
+    narrative: 'Às 23h41, a cidade apagou. Uma janela continuou acesa.',
+  },
+  {
+    ...base,
+    id: 'PRT-023',
+    number: 23,
+    name: 'Arquivo Proibido',
+    category: 'event',
+    element: 'conhecimento',
+    rarity: 'epica',
+    artwork: 'prototype/arquivo.svg',
+    effects: [EFFECT_PLACEHOLDER],
+    narrative: 'Pasta 0-17. Acesso negado. Acesso negado. Acesso concedido.',
+  },
+  {
+    ...base,
+    id: 'PRT-026',
+    number: 26,
+    name: 'Rastro Vermelho',
+    category: 'event',
+    element: 'sangue',
+    rarity: 'comum',
+    artwork: 'prototype/fenda.svg',
+    effects: [EFFECT_PLACEHOLDER],
+  },
+  {
+    ...base,
+    id: 'PRT-029',
+    number: 29,
+    name: 'Detector de Anomalias',
+    category: 'equipment',
+    element: 'conhecimento',
+    rarity: 'incomum',
+    artwork: 'prototype/lanterna.svg',
+    effects: [EFFECT_PLACEHOLDER],
+    narrative: 'O ponteiro só se move quando ninguém está olhando para ele.',
+  },
+];
+
+export function findExampleCard(id: string): Card | undefined {
+  return EXAMPLE_CARDS.find((c) => c.id === id);
+}
