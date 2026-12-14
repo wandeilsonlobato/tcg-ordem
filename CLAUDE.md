@@ -24,12 +24,17 @@ Visão geral completa: `README.md`.
 | **Direção criativa** | ChatGPT | Direção de arte, game design, identidade visual, documentação e revisão | Não altera código nem arquitetura técnica sem alinhamento |
 | **Engenharia** | Claude Code | Arquitetura, programação, implementação, testes e manutenção técnica | Não decide mecânicas, regras, arte nem identidade visual |
 
-Regras de convivência:
+### Fluxo de colaboração
 
-1. **Somente o diretor aprova.** Nenhuma IA transforma proposta em decisão aprovada por conta própria.
-2. Cada IA propõe **dentro da sua área**. Fora dela, apenas aponta problemas ou dúvidas.
-3. Quando a engenharia depender de uma decisão de design ainda pendente, o Claude Code **para e pergunta** — não preenche a lacuna com suposições.
-4. O ChatGPT não acessa o repositório diretamente (salvo indicação do diretor). Conteúdo produzido por ele entra no repositório pelo diretor ou pelo Claude Code, com a origem registrada.
+1. **O diretor define as prioridades e aprova as decisões.** Nenhuma IA transforma proposta em decisão aprovada por conta própria.
+2. **O ChatGPT propõe e desenvolve** os conteúdos de game design, direção artística e identidade visual.
+3. **O Claude Code mantém a documentação no repositório**, implementa as decisões aprovadas e cuida da engenharia.
+4. **O diretor leva ao Claude Code os conteúdos produzidos pelo ChatGPT** para que sejam incorporados aos documentos. O ChatGPT trabalha fora do repositório; não se deve presumir que ele tenha acesso direto ou permanente a ele.
+5. **Ao incorporar conteúdo do ChatGPT, o Claude Code preserva a intenção original.** Pode ajustar formato e organização para seguir os padrões do documento, mas não o sentido. Registra a origem (ex.: "Conteúdo do ChatGPT trazido pelo diretor em AAAA-MM-DD").
+6. **Conflitos são sinalizados antes de qualquer alteração.** Se o conteúdo recebido contradizer uma decisão aprovada, outro documento ou uma restrição técnica, o Claude Code aponta o conflito ao diretor e aguarda orientação.
+7. **O Claude Code não reinterpreta nem modifica decisões criativas aprovadas** sem autorização expressa do diretor.
+8. Cada IA propõe **dentro da sua área**. Fora dela, apenas aponta problemas ou dúvidas.
+9. Quando a engenharia depender de uma decisão de design ainda pendente, o Claude Code **para e pergunta** — não preenche a lacuna com suposições.
 
 ### Donos de cada documento
 
@@ -44,7 +49,7 @@ Regras de convivência:
 | `docs/ROADMAP.md` | Gestão | Diretor (com apoio das IAs) | Diretor |
 | `docs/ARQUITETURA.md` | Engenharia | Claude Code | Diretor |
 
-"Dono" é quem redige e mantém. Qualquer agente pode **sugerir** alterações em qualquer documento, desde que as marque como sugestão.
+"Dono (redação)" é quem produz o conteúdo da área. A manutenção dos arquivos no repositório é sempre do Claude Code, seguindo o fluxo acima. Qualquer agente pode **sugerir** alterações em qualquer documento, desde que as marque como sugestão.
 
 ---
 
@@ -169,13 +174,13 @@ ORDEM-TCG/
 - **PROC-03** `[APROVADO]` Documentação em português brasileiro. — 2026-12-14, diretor.
 - **PROC-04** `[APROVADO]` Estrutura de pastas da seção 5. — 2026-12-14, diretor.
 - **PROC-05** `[APROVADO]` Distinção obrigatória entre aprovado, em avaliação, pendente e ideia futura. — 2026-12-14, diretor.
+- **PROC-08** `[APROVADO]` Fluxo de colaboração da seção 2: o diretor leva ao Claude Code o conteúdo do ChatGPT; o Claude Code incorpora preservando a intenção e sinaliza conflitos antes de alterar. — 2026-12-14, diretor (Prompt 02).
 
 ### Em avaliação
 - **PROC-06** `[EM AVALIAÇÃO]` Tabela de "donos" de cada documento (seção 2), proposta pelo Claude Code.
 - **PROC-07** `[EM AVALIAÇÃO]` Códigos de referência por documento (`GDD-01`, `ART-01` etc.), proposta pelo Claude Code.
 
 ### Pendentes
-- **PROC-08** `[PENDENTE]` Como o conteúdo do ChatGPT entra no repositório (diretor copia? Claude Code transcreve? ChatGPT com acesso ao GitHub?).
 - **PROC-09** `[PENDENTE]` Visibilidade (hoje público) e estratégia de branches do repositório no GitHub. A visibilidade se relaciona com GDD-02 (propriedade intelectual).
 - **PROC-10** `[PENDENTE]` Idioma do código (identificadores, commits, comentários).
 

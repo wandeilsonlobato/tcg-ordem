@@ -33,6 +33,20 @@ Opções a avaliar (nenhuma escolhida):
 
 Status: **GDD-02** `[PENDENTE]`.
 
+### O que a pendência bloqueia e o que ela não bloqueia
+
+A pendência de GDD-02 **não impede** o desenvolvimento de:
+- conceitos de jogo;
+- mecânicas originais;
+- protótipos abstratos;
+- identidade visual própria.
+
+Até a decisão ser tomada:
+- **Não** utilizar personagens, artes, símbolos ou textos oficiais como conteúdo definitivo.
+- **Não** criar cartas oficiais baseadas em personagens licenciados.
+- **Permitido:** exemplos abstratos e elementos originais, desde que claramente identificados como experimentais.
+- **Não** assumir que o projeto poderá ser comercializado utilizando propriedade intelectual de terceiros.
+
 ## 3. Pilares de design
 
 Os pilares guiam todas as decisões de design. **Ainda não foram definidos.**
@@ -109,7 +123,7 @@ Tudo `[PENDENTE]`:
 - **GDD-04** `[EM AVALIAÇÃO]` Cinco categorias de cartas: Agentes, Criaturas, Rituais, Equipamentos, Eventos (origem: estrutura de pastas definida pelo diretor; funções não definidas).
 
 ### Pendentes
-- **GDD-02** `[PENDENTE]` Enquadramento de propriedade intelectual (fã / licenciado / universo próprio). **Bloqueia** uso de nomes, personagens e elementos oficiais.
+- **GDD-02** `[PENDENTE]` Enquadramento de propriedade intelectual (fã / licenciado / universo próprio). **Bloqueia** uso de nomes, personagens e elementos oficiais como conteúdo definitivo; **não bloqueia** conceitos, mecânicas originais, protótipos abstratos e identidade visual própria (ver seção 2).
 - **GDD-03** `[PENDENTE]` Pilares de design.
 - **GDD-05** `[PENDENTE]` Público-alvo, faixa etária, número de jogadores e duração de partida.
 - **GDD-06** `[PENDENTE]` Sistema de raridade e estrutura de coleções.

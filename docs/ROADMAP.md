@@ -4,7 +4,7 @@
 **Área:** Gestão · **Dono:** diretor (com apoio das IAs) · **Aprovação:** diretor
 **Última atualização:** 2026-12-14
 
-> Somente a **Fase 0** está aprovada. As demais fases são uma **proposta de sequência** (`RM-02`, `[EM AVALIAÇÃO]`) para discussão.
+> Somente o **planejamento da Fase 0** está aprovado. As demais fases são uma **proposta de sequência** (`RM-02`, `[EM AVALIAÇÃO]`) para discussão.
 > Nenhuma fase começa sem aprovação expressa do diretor.
 
 ---
@@ -13,7 +13,7 @@
 
 | Fase | Nome | Áreas principais | Status |
 |---|---|---|---|
-| 0 | Fundação documental | Processo | **Em andamento** `[APROVADO]` |
+| 0 | Fundação documental | Processo | Planejamento `[APROVADO]` · **aguardando aprovação final** |
 | 1 | Conceito e enquadramento | Design, gestão | `[EM AVALIAÇÃO]` |
 | 2 | Regras v0 e protótipo em papel | Design | `[EM AVALIAÇÃO]` |
 | 3 | Identidade visual e anatomia da carta | Arte | `[EM AVALIAÇÃO]` |
@@ -26,12 +26,19 @@ Fases 2 e 3 podem correr em paralelo depois da Fase 1. A Fase 4 pode começar em
 
 ---
 
-## Fase 0 — Fundação documental `[APROVADO]`
+## Fase 0 — Fundação documental
 
 - **Objetivo:** estrutura do repositório e documentação base, sem desenvolvimento.
 - **Entregáveis:** estrutura de pastas; `CLAUDE.md`; `README.md`; os seis documentos de `docs/`.
 - **Responsável:** Claude Code (redação), diretor (aprovação).
-- **Critério de saída:** diretor revisa e aprova a documentação base; documentação enviada para https://github.com/wandeilsonlobato/tcg-ordem.
+
+| Etapa | Descrição | Status |
+|---|---|---|
+| 1. Planejamento | Escopo e entregáveis definidos pelo diretor (Prompt 01) | `[APROVADO]` — 2026-12-14 |
+| 2. Execução | Entregáveis produzidos e enviados para https://github.com/wandeilsonlobato/tcg-ordem; ajustes pós-revisão (Prompt 02) | Concluída |
+| 3. Revisão e aprovação final | Diretor revisa a documentação final e a aprova expressamente | **Aguardando o diretor** |
+
+- **Critério de conclusão:** a Fase 0 só é considerada concluída quando o diretor **aprovar expressamente** a documentação final. Entregar os arquivos ou enviá-los ao GitHub não conclui a fase.
 
 ## Fase 1 — Conceito e enquadramento
 
@@ -84,7 +91,7 @@ Fases 2 e 3 podem correr em paralelo depois da Fase 1. A Fase 4 pode começar em
 
 ## Prioridades atuais
 
-1. Aprovar a fundação documental (Fase 0).
+1. Aprovação final da documentação da Fase 0 pelo diretor.
 2. Resolver **GDD-02 — propriedade intelectual**: é a decisão de maior impacto.
 3. Definir pilares e categorias (Fase 1).
 
@@ -93,7 +100,8 @@ Fases 2 e 3 podem correr em paralelo depois da Fase 1. A Fase 4 pode começar em
 ## Registro de decisões
 
 ### Aprovadas
-- **RM-01** `[APROVADO]` Fase 0 como etapa atual; nenhuma implementação antes de aprovação. — 2026-12-14, diretor.
+- **RM-01** `[APROVADO]` Planejamento da Fase 0 como etapa atual; nenhuma implementação antes de aprovação. — 2026-12-14, diretor.
+- **RM-08** `[APROVADO]` A Fase 0 só é concluída com aprovação expressa do diretor sobre a documentação final. — 2026-12-14, diretor (Prompt 02).
 
 ### Em avaliação
 - **RM-02** `[EM AVALIAÇÃO]` Sequência de fases 1 a 7 — proposta do Claude Code.
