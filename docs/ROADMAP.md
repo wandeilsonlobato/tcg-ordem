@@ -1,0 +1,108 @@
+# ROADMAP
+
+**Propósito:** organizar as etapas do desenvolvimento, prioridades, entregáveis e objetivos de cada fase.
+**Área:** Gestão · **Dono:** diretor (com apoio das IAs) · **Aprovação:** diretor
+**Última atualização:** 2026-12-14
+
+> Somente a **Fase 0** está aprovada. As demais fases são uma **proposta de sequência** (`RM-02`, `[EM AVALIAÇÃO]`) para discussão.
+> Nenhuma fase começa sem aprovação expressa do diretor.
+
+---
+
+## Visão geral
+
+| Fase | Nome | Áreas principais | Status |
+|---|---|---|---|
+| 0 | Fundação documental | Processo | **Em andamento** `[APROVADO]` |
+| 1 | Conceito e enquadramento | Design, gestão | `[EM AVALIAÇÃO]` |
+| 2 | Regras v0 e protótipo em papel | Design | `[EM AVALIAÇÃO]` |
+| 3 | Identidade visual e anatomia da carta | Arte | `[EM AVALIAÇÃO]` |
+| 4 | Modelo de dados e arquitetura | Engenharia | `[EM AVALIAÇÃO]` |
+| 5 | Protótipo digital | Engenharia | `[EM AVALIAÇÃO]` |
+| 6 | Primeira coleção | Design, arte, engenharia | `[EM AVALIAÇÃO]` |
+| 7 | Produção física e lançamento digital | Todas | `[EM AVALIAÇÃO]` |
+
+Fases 2 e 3 podem correr em paralelo depois da Fase 1. A Fase 4 pode começar em paralelo à Fase 2, mas só fecha depois das regras v0.
+
+---
+
+## Fase 0 — Fundação documental `[APROVADO]`
+
+- **Objetivo:** estrutura do repositório e documentação base, sem desenvolvimento.
+- **Entregáveis:** estrutura de pastas; `CLAUDE.md`; `README.md`; os seis documentos de `docs/`.
+- **Responsável:** Claude Code (redação), diretor (aprovação).
+- **Critério de saída:** diretor revisa e aprova a documentação base; documentação enviada para https://github.com/wandeilsonlobato/tcg-ordem.
+
+## Fase 1 — Conceito e enquadramento
+
+- **Objetivo:** decisões que bloqueiam todo o resto.
+- **Entregáveis:** enquadramento de PI (GDD-02); pilares (GDD-03); público e experiência (GDD-05); tom (GDD-08); categorias de carta confirmadas (GDD-04); modelo de negócio inicial (GDD-09).
+- **Responsável:** ChatGPT (propostas), diretor (aprovação).
+- **Critério de saída:** itens acima marcados `[APROVADO]` no GDD.
+
+## Fase 2 — Regras v0 e protótipo em papel
+
+- **Objetivo:** primeira versão jogável das regras, testada sem tecnologia.
+- **Entregáveis:** tópicos essenciais de `REGRAS.md` (REG-01 a REG-14) aprovados; conjunto de cartas de teste marcadas como `EXEMPLO — NÃO OFICIAL`; relatório de partidas de teste.
+- **Responsável:** ChatGPT (design), diretor (teste e aprovação).
+- **Critério de saída:** regras v0 aprovadas.
+
+## Fase 3 — Identidade visual e anatomia da carta
+
+- **Objetivo:** sistema visual e layout da carta.
+- **Entregáveis:** direção de arte (ART-02, ART-03); logotipo, paleta, tipografia, símbolos; moldura e verso da carta.
+- **Responsável:** ChatGPT (direção), diretor (aprovação).
+- **Critério de saída:** IV-02 a IV-07 e ART-04 aprovados.
+
+## Fase 4 — Modelo de dados e arquitetura
+
+- **Objetivo:** definir tecnicamente como as cartas e o jogo serão representados.
+- **Entregáveis:** formato dos arquivos de carta (ARQ-04); escolha de tecnologias com justificativa (ARQ-02, ARQ-03); convenções de código; repositório configurado.
+- **Responsável:** Claude Code (proposta), diretor (aprovação).
+- **Critério de saída:** decisões ARQ aprovadas; nenhuma dependência instalada antes disso.
+
+## Fase 5 — Protótipo digital
+
+- **Objetivo:** validar regras v0 em código.
+- **Entregáveis:** motor de regras com testes; interface mínima para partida de teste; gerador de visualização de cartas a partir dos dados.
+- **Responsável:** Claude Code.
+- **Critério de saída:** partida completa jogável no protótipo, com testes cobrindo as regras aprovadas.
+
+## Fase 6 — Primeira coleção
+
+- **Objetivo:** primeira coleção oficial.
+- **Entregáveis:** lista de cartas aprovadas em `cards/`; ilustrações com licença registrada; balanceamento testado.
+- **Critério de saída:** coleção aprovada pelo diretor.
+
+## Fase 7 — Produção física e lançamento digital
+
+- **Objetivo:** levar o jogo às pessoas.
+- **Entregáveis:** arquivos de impressão; fornecedor gráfico; plataforma digital publicada.
+- **Dependências:** GDD-02 (PI) e GDD-09 (modelo de negócio) resolvidos.
+
+---
+
+## Prioridades atuais
+
+1. Aprovar a fundação documental (Fase 0).
+2. Resolver **GDD-02 — propriedade intelectual**: é a decisão de maior impacto.
+3. Definir pilares e categorias (Fase 1).
+
+---
+
+## Registro de decisões
+
+### Aprovadas
+- **RM-01** `[APROVADO]` Fase 0 como etapa atual; nenhuma implementação antes de aprovação. — 2026-12-14, diretor.
+
+### Em avaliação
+- **RM-02** `[EM AVALIAÇÃO]` Sequência de fases 1 a 7 — proposta do Claude Code.
+- **RM-03** `[EM AVALIAÇÃO]` Prototipagem em papel antes do protótipo digital.
+
+### Pendentes
+- **RM-04** `[PENDENTE]` Prazos ou metas de tempo por fase.
+- **RM-05** `[PENDENTE]` Ferramenta de acompanhamento de tarefas (GitHub Issues/Projects ou outra).
+
+### Ideias futuras
+- **RM-06** `[IDEIA FUTURA]` Expansões periódicas após a primeira coleção.
+- **RM-07** `[IDEIA FUTURA]` Cena competitiva/organizada.
