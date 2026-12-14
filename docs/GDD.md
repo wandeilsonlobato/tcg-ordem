@@ -72,26 +72,45 @@ Tudo `[PENDENTE]`:
 
 ## 5. Categorias de cartas
 
-A estrutura de pastas do repositório (`cards/`) foi criada com cinco categorias. **A existência dessas categorias como tipos de carta do jogo ainda não foi aprovada** — elas estão em avaliação.
+As cinco categorias estão **aprovadas** (GDD-04). Origem: briefing de direção de arte do ChatGPT, trazido e aprovado pelo diretor em 2026-12-14.
 
-| Categoria (pasta) | Nome provisório | Função no jogo | Status |
+| Categoria (pasta) | Nome | Exibe ATK/DEF | Status |
 |---|---|---|---|
-| `agents/` | Agentes | A definir | `[EM AVALIAÇÃO]` |
-| `creatures/` | Criaturas | A definir | `[EM AVALIAÇÃO]` |
-| `rituals/` | Rituais | A definir | `[EM AVALIAÇÃO]` |
-| `equipment/` | Equipamentos | A definir | `[EM AVALIAÇÃO]` |
-| `events/` | Eventos | A definir | `[EM AVALIAÇÃO]` |
+| `agents/` | Agentes | Sim | `[APROVADO]` |
+| `creatures/` | Criaturas | Sim | `[APROVADO]` |
+| `rituals/` | Rituais | Não (suporte) | `[APROVADO]` |
+| `equipment/` | Equipamentos | Não (suporte) | `[APROVADO]` |
+| `events/` | Eventos | Não (suporte) | `[APROVADO]` |
+
+- Agentes e Criaturas exibem **ATK** e **DEF**; cartas de suporte não. `[APROVADO]`
+- Cartas **não** têm pontos de vida (HP). `[APROVADO]`
+- O funcionamento de cada categoria está em `REGRAS.md`.
 
 Pendências relacionadas:
-- Se a lista é completa ou se haverá outras categorias (ex.: algo equivalente a recurso/energia). `[PENDENTE]`
-- Se existirão subtipos, afinidades ou "elementos" que cruzam categorias. `[PENDENTE]`
-- Se criaturas e agentes são lados opostos, controlados pelo mesmo jogador, ou outra relação. `[PENDENTE]`
+- Se Eventos ocupam um espaço de suporte no campo ou são usados e descartados. `[PENDENTE]` (REG-10)
+- Se criaturas e agentes podem estar no mesmo deck ou pertencem a lados diferentes. `[PENDENTE]`
+
+## 5A. Elementos
+
+Cinco elementos `[APROVADO]` como parte do jogo: **Sangue, Morte, Conhecimento, Energia e Medo**.
+
+- ⚠️ **Os nomes coincidem com os elementos oficiais do universo de Ordem Paranormal.** Pela regra da GDD-02, eles estão em uso como **experimentais** até a decisão de propriedade intelectual (decisão do diretor em 2026-12-14). Se a GDD-02 exigir universo próprio, os nomes precisarão ser trocados.
+- Símbolos, texturas e tratamentos visuais de cada elemento são **originais** do ORDEM TCG (ver `IDENTIDADE-VISUAL.md`).
+- O papel dos elementos nas regras está em `REGRAS.md` (REG-21).
 
 ## 6. Colecionabilidade
 
-Referência de **organização**: Pokémon TCG (coleções, numeração dentro da coleção, símbolos de raridade e de coleção). Detalhes `[PENDENTE]`:
+Referência de **organização**: Pokémon TCG (coleções, numeração dentro da coleção, símbolos de raridade e de coleção).
 
-- Níveis de raridade e como são indicados.
+**Raridades** `[APROVADO]`: Comum, Incomum, Rara, Épica e Lendária. Tratamento visual em `IDENTIDADE-VISUAL.md`.
+
+**Pacotes (boosters) digitais** `[APROVADO]` como parte da experiência, com a sequência de abertura descrita em `DIRECAO-ARTISTICA.md`. Conteúdo e probabilidades de cada pacote: `[PENDENTE]`.
+
+**Mercado** `[IDEIA FUTURA]`: aparece na interface como tela futura; nenhuma economia ou mercado real nesta etapa.
+
+Detalhes `[PENDENTE]`:
+
+- Indicação da raridade na carta física.
 - Estrutura de coleções/expansões e tamanho de cada uma.
 - Numeração das cartas (ex.: número/total da coleção).
 - Variantes (arte alternativa, acabamento especial).
@@ -118,15 +137,20 @@ Tudo `[PENDENTE]`:
 
 ### Aprovadas
 - **GDD-01** `[APROVADO]` Nome de trabalho ORDEM TCG; gênero TCG; inspiração em Ordem Paranormal; cartas físicas e plataforma digital; Pokémon TCG como referência de organização e colecionabilidade; mecânicas e identidade visual próprias. — 2026-12-14, diretor.
+- **GDD-04** `[APROVADO]` Cinco categorias: Agentes e Criaturas (com ATK/DEF) e Rituais, Equipamentos e Eventos (suportes, sem ATK/DEF). Cartas sem HP. — 2026-12-14, diretor (briefing de arte do ChatGPT).
+- **GDD-06** `[APROVADO]` (parcial) Cinco raridades: Comum, Incomum, Rara, Épica, Lendária. Estrutura de coleções continua pendente (GDD-06b). — 2026-12-14, diretor.
+- **GDD-10** `[APROVADO]` Cinco elementos: Sangue, Morte, Conhecimento, Energia, Medo — **nomes experimentais** por causa da GDD-02. — 2026-12-14, diretor.
+- **GDD-11** `[APROVADO]` Abertura de pacotes digitais como parte da experiência; mercado apenas como tela futura, sem economia real. — 2026-12-14, diretor.
 
 ### Em avaliação
-- **GDD-04** `[EM AVALIAÇÃO]` Cinco categorias de cartas: Agentes, Criaturas, Rituais, Equipamentos, Eventos (origem: estrutura de pastas definida pelo diretor; funções não definidas).
+- Nenhuma.
 
 ### Pendentes
+- **GDD-12** `[PENDENTE]` **Regras detalhadas aprovadas em conversas anteriores** (funcionamento de ATK/DEF, posições de combate, turnos, efeitos, elementos, raridades, pontos de vida, espaços do campo e banimento). O diretor informou que já foram aprovadas, mas o texto ainda não foi trazido ao repositório. O Claude Code não tem acesso a essas conversas e não reconstruiu as regras. Ver `REGRAS.md`.
+- **GDD-06b** `[PENDENTE]` Estrutura de coleções, numeração, conteúdo e probabilidades dos pacotes.
 - **GDD-02** `[PENDENTE]` Enquadramento de propriedade intelectual (fã / licenciado / universo próprio). **Bloqueia** uso de nomes, personagens e elementos oficiais como conteúdo definitivo; **não bloqueia** conceitos, mecânicas originais, protótipos abstratos e identidade visual própria (ver seção 2).
 - **GDD-03** `[PENDENTE]` Pilares de design.
 - **GDD-05** `[PENDENTE]` Público-alvo, faixa etária, número de jogadores e duração de partida.
-- **GDD-06** `[PENDENTE]` Sistema de raridade e estrutura de coleções.
 - **GDD-07** `[PENDENTE]` Paridade de regras entre físico e digital.
 - **GDD-08** `[PENDENTE]` Tom e uso de narrativa.
 - **GDD-09** `[PENDENTE]` Modelo de negócio (gratuito, venda de produtos, digital pago…) — depende de GDD-02 e afeta `ARQUITETURA.md`.

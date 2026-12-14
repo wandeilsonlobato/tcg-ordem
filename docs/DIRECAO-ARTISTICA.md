@@ -9,14 +9,44 @@
 
 ---
 
-## 1. Atmosfera
+## 1. Atmosfera `[APROVADO]`
 
-`[PENDENTE]` — depende do tom definido no GDD (GDD-08).
+> Origem: briefing "Direção de arte e design system" do ChatGPT, trazido e aprovado pelo diretor em 2026-12-14.
 
-Perguntas a responder:
-- Que emoção a arte deve provocar (medo, mistério, tensão, admiração)?
-- Nível de horror gráfico aceitável (depende da faixa etária — GDD-05).
-- Ambientação: urbana, contemporânea, rural, onírica, mista?
+A experiência deve transmitir a sensação de um **sistema digital de uma organização investigativa secreta**, combinando horror paranormal, investigação, colecionismo premium e interface tática moderna.
+
+**Palavras-chave:** investigação paranormal · horror moderno · arquivos confidenciais · tecnologia tática · colecionismo premium · interface cinematográfica · design editorial.
+
+**Evitar:**
+- Fantasia medieval genérica.
+- Aparência de template de IA.
+- Textos gerados dentro de imagens.
+- Ornamentação excessiva.
+- Excesso de efeitos e partículas.
+- Interface semelhante a painel administrativo genérico.
+
+Ainda `[PENDENTE]`: nível de horror gráfico aceitável (depende da faixa etária — GDD-05).
+
+## 1A. Movimento e animação `[APROVADO]`
+
+| Nível | Onde | Tratamento |
+|---|---|---|
+| Navegação | Troca de telas, menus | Discreto |
+| Inspeção | Carta em destaque | Inclinação 3D (tilt), reflexos e holografia |
+| Eventos especiais | Abertura de pacotes, raridades altas | Cinematográfico |
+
+- Suporte a dispositivos móveis, desempenho adequado e respeito à preferência do sistema por **movimento reduzido**.
+- Animações nunca alteram a lógica do jogo.
+
+### Sequência de abertura de pacotes `[APROVADO]`
+1. Apresentação do pacote.
+2. Interação para abrir.
+3. Ruptura e animação do invólucro.
+4. Revelação individual das cartas.
+5. Efeitos proporcionais à raridade.
+6. Registro das cartas na coleção.
+
+Com opção de **revelar todas** de uma vez.
 
 ## 2. Referências visuais
 
@@ -59,6 +89,8 @@ Pendências `[PENDENTE]`:
 - Fluxo de aprovação de arte (rascunho → revisão → final).
 - Crédito de artista na carta.
 - **Registro de origem e licença** de cada arquivo em `assets/illustrations/` (formato a definir: planilha, arquivo de metadados ao lado da imagem etc.).
+- A ilustração é um **arquivo independente, sem textos ou atributos incorporados** `[APROVADO]` — 2026-12-14. Nome, atributos e efeitos são sempre sobrepostos pelos componentes da carta.
+- O protótipo usa **ilustrações abstratas provisórias** (SVG originais, sem figuras do universo de inspiração), marcadas como placeholder `[EM AVALIAÇÃO]`.
 
 ## 6. Requisitos técnicos de arte (para impressão e digital)
 
@@ -74,13 +106,17 @@ Itens técnicos levantados pela engenharia — **não aprovados**, apenas para o
 
 ### Aprovadas
 - **ART-01** `[APROVADO]` Identidade visual própria; Pokémon TCG não é referência visual. — 2026-12-14, diretor.
+- **ART-02** `[APROVADO]` (parcial) Atmosfera, palavras-chave e lista do que evitar (seção 1). Estilo de ilustração continua pendente (ART-02b). — 2026-12-14, diretor (briefing ChatGPT).
+- **ART-10** `[APROVADO]` Ilustração como arquivo independente, sem texto. — 2026-12-14, diretor.
+- **ART-11** `[APROVADO]` Três níveis de animação, suporte a movimento reduzido e sequência de abertura de pacotes (seção 1A). — 2026-12-14, diretor.
 
 ### Em avaliação
-- **ART-05** `[EM AVALIAÇÃO]` Tamanho físico padrão de TCG (63 × 88 mm) — hipótese da engenharia.
+- **ART-05** `[EM AVALIAÇÃO]` Tamanho físico padrão de TCG (63 × 88 mm) — hipótese da engenharia. O protótipo usa a proporção 63:88.
 - **ART-06** `[EM AVALIAÇÃO]` Requisitos técnicos de impressão (seção 6) — hipótese da engenharia.
+- **ART-12** `[EM AVALIAÇÃO]` Ilustrações abstratas provisórias do protótipo.
 
 ### Pendentes
-- **ART-02** `[PENDENTE]` Atmosfera e estilo artístico.
+- **ART-02b** `[PENDENTE]` Estilo artístico das ilustrações.
 - **ART-03** `[PENDENTE]` Origem das ilustrações (artistas, própria, IA, mista) e política de direitos.
 - **ART-04** `[PENDENTE]` Composição da carta (depende de REG-09 e GDD-04).
 - **ART-07** `[PENDENTE]` Fluxo de briefing e aprovação de arte.

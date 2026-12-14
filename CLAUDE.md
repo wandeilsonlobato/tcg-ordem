@@ -3,7 +3,7 @@
 > Este arquivo vale para **qualquer agente de IA** que trabalhe no repositório ORDEM TCG (Claude Code, ChatGPT ou outro).
 > Leia-o inteiro antes de qualquer tarefa. Em caso de conflito com um pedido pontual, pergunte ao diretor do projeto.
 
-**Última atualização:** 2026-12-14 · **Fase atual:** Fase 0 — Fundação documental (ver `docs/ROADMAP.md`)
+**Última atualização:** 2026-12-14 · **Fase atual:** Fase 3A — Design system e protótipo visual (ver `docs/ROADMAP.md`)
 
 ---
 
@@ -111,6 +111,8 @@ ORDEM-TCG/
 └── tests/                 ← testes automatizados (vazio até aprovação)
 ```
 
+- Código: React + TypeScript + Vite. Estrutura detalhada de `src/`, fontes e dependências em `docs/ARQUITETURA.md`, seção 0.
+- Comandos: `npm install`, `npm run dev` (protótipo), `npm test` (testes), `npm run build`.
 - `docs/` é a **fonte da verdade**. Se o código divergir da documentação aprovada, a documentação prevalece até o diretor decidir o contrário.
 - `cards/` só recebe cartas **aprovadas**. O formato dos arquivos de carta ainda é `[PENDENTE]` (ver `docs/ARQUITETURA.md`).
 - As subpastas de `cards/` refletem categorias **provisórias** (ver `docs/GDD.md`, GDD-04).

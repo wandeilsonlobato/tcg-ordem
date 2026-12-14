@@ -4,7 +4,7 @@
 **Área:** Gestão · **Dono:** diretor (com apoio das IAs) · **Aprovação:** diretor
 **Última atualização:** 2026-12-14
 
-> Somente o **planejamento da Fase 0** está aprovado. As demais fases são uma **proposta de sequência** (`RM-02`, `[EM AVALIAÇÃO]`) para discussão.
+> A **Fase 0 está concluída** e a **Fase 3A (protótipo visual)** está autorizada. As demais fases continuam como **proposta de sequência** (`RM-02`, `[EM AVALIAÇÃO]`).
 > Nenhuma fase começa sem aprovação expressa do diretor.
 
 ---
@@ -13,7 +13,8 @@
 
 | Fase | Nome | Áreas principais | Status |
 |---|---|---|---|
-| 0 | Fundação documental | Processo | Planejamento `[APROVADO]` · **aguardando aprovação final** |
+| 0 | Fundação documental | Processo | **Concluída** — aprovada em 2026-12-14 |
+| 3A | Design system e protótipo visual | Arte, engenharia | **Em andamento** `[APROVADO]` |
 | 1 | Conceito e enquadramento | Design, gestão | `[EM AVALIAÇÃO]` |
 | 2 | Regras v0 e protótipo em papel | Design | `[EM AVALIAÇÃO]` |
 | 3 | Identidade visual e anatomia da carta | Arte | `[EM AVALIAÇÃO]` |
@@ -36,9 +37,26 @@ Fases 2 e 3 podem correr em paralelo depois da Fase 1. A Fase 4 pode começar em
 |---|---|---|
 | 1. Planejamento | Escopo e entregáveis definidos pelo diretor (Prompt 01) | `[APROVADO]` — 2026-12-14 |
 | 2. Execução | Entregáveis produzidos e enviados para https://github.com/wandeilsonlobato/tcg-ordem; ajustes pós-revisão (Prompt 02) | Concluída |
-| 3. Revisão e aprovação final | Diretor revisa a documentação final e a aprova expressamente | **Aguardando o diretor** |
+| 3. Revisão e aprovação final | Diretor revisa a documentação final e a aprova expressamente | `[APROVADO]` — 2026-12-14 |
 
 - **Critério de conclusão:** a Fase 0 só é considerada concluída quando o diretor **aprovar expressamente** a documentação final. Entregar os arquivos ou enviá-los ao GitHub não conclui a fase.
+- **Concluída em 2026-12-14** por aprovação expressa do diretor.
+
+## Fase 3A — Design system e protótipo visual `[APROVADO]`
+
+Antecipada por decisão do diretor (2026-12-14), antes das Fases 1 e 2. Usa dados de exemplo e não implementa regras.
+
+- **Objetivo:** identidade visual aplicada, design system centralizado e componentes de carta reutilizáveis, com protótipos das telas principais.
+- **Base:** briefing "Direção de arte e design system" do ChatGPT (ver `IDENTIDADE-VISUAL.md` e `DIRECAO-ARTISTICA.md`).
+- **Tecnologia:** React + TypeScript + Vite (ARQ-03).
+- **Fora do escopo:** regras de jogo, economia e mercado reais.
+
+| Entrega | Conteúdo | Status |
+|---|---|---|
+| 1 | Design system, componentes de carta, carta de demonstração e telas **Central da Ordem, Coleção, Inspeção de Carta e Campo de Batalha** | Em andamento |
+| 2 | Abertura de pacotes, Construção de decks, Arquivo paranormal, Mercado futuro, Perfil e configurações | Só após o diretor aprovar a Entrega 1 |
+
+- **Critério de conclusão:** diretor aprova expressamente as duas entregas.
 
 ## Fase 1 — Conceito e enquadramento
 
@@ -91,9 +109,10 @@ Fases 2 e 3 podem correr em paralelo depois da Fase 1. A Fase 4 pode começar em
 
 ## Prioridades atuais
 
-1. Aprovação final da documentação da Fase 0 pelo diretor.
-2. Resolver **GDD-02 — propriedade intelectual**: é a decisão de maior impacto.
-3. Definir pilares e categorias (Fase 1).
+1. Fase 3A — Entrega 1 do protótipo visual.
+2. Trazer ao repositório as regras detalhadas já aprovadas (GDD-12).
+3. Resolver **GDD-02 — propriedade intelectual**: é a decisão de maior impacto.
+4. Definir pilares (Fase 1).
 
 ---
 
@@ -102,6 +121,8 @@ Fases 2 e 3 podem correr em paralelo depois da Fase 1. A Fase 4 pode começar em
 ### Aprovadas
 - **RM-01** `[APROVADO]` Planejamento da Fase 0 como etapa atual; nenhuma implementação antes de aprovação. — 2026-12-14, diretor.
 - **RM-08** `[APROVADO]` A Fase 0 só é concluída com aprovação expressa do diretor sobre a documentação final. — 2026-12-14, diretor (Prompt 02).
+- **RM-09** `[APROVADO]` Fase 0 concluída. — 2026-12-14, diretor.
+- **RM-10** `[APROVADO]` Fase 3A (design system e protótipo visual) antecipada, em duas entregas. — 2026-12-14, diretor.
 
 ### Em avaliação
 - **RM-02** `[EM AVALIAÇÃO]` Sequência de fases 1 a 7 — proposta do Claude Code.

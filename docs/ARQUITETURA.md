@@ -4,8 +4,58 @@
 **Área:** Engenharia · **Dono:** Claude Code · **Aprovação:** diretor
 **Última atualização:** 2026-12-14
 
-> **Nenhuma tecnologia foi escolhida e nenhuma dependência foi instalada.**
-> Tudo abaixo é análise para orientar decisões futuras (Fase 4 do roadmap). Escolhas só valem com o marcador `[APROVADO]`.
+> Escolhas só valem com o marcador `[APROVADO]`. As decisões aprovadas para a Fase 3A (protótipo visual) estão na seção 0; o restante continua como análise para a Fase 4.
+
+---
+
+## 0. Decisões da Fase 3A — design system e protótipo visual `[APROVADO]`
+
+Aprovadas pelo diretor em 2026-12-14.
+
+| Item | Decisão |
+|---|---|
+| Linguagem | TypeScript (ARQ-02) |
+| Design system e protótipos | React + Vite (ARQ-03) |
+| Compatibilidade | Manter migração possível para Next.js: componentes sem APIs específicas do Vite, CSS Modules + variáveis CSS, sem roteador externo, acesso a arquivos de ilustração isolado em um único adaptador |
+| Estilos | Design tokens em variáveis CSS; estilos por elemento e por raridade aplicados por atributos, nunca duplicados por carta |
+| Cartas | Montadas por componentes a partir de dados + ilustração (ARQ-05) |
+| Fontes | Barlow Condensed e IBM Plex em `assets/fonts/`, com licença OFL |
+| Regras | Motor de regras separado da apresentação; animações não alteram a lógica (ARQ-01). O protótipo não implementa regras: o campo de batalha mostra um estado estático de exemplo |
+| Testes | Vitest (executor de testes do ecossistema Vite) |
+
+### Estrutura do código
+
+```
+ORDEM-TCG/
+├── index.html · package.json · vite.config.ts · tsconfig*.json
+├── assets/fonts/                 fontes + licenças OFL
+├── assets/illustrations/prototype/  ilustrações provisórias (SVG, sem texto)
+├── src/
+│   ├── main.tsx · App.tsx        entrada e navegação
+│   ├── design-system/            tokens, fontes, estilos globais, elementos, raridades, símbolos
+│   ├── components/card/          Card + os 11 componentes da carta
+│   ├── components/ui/            componentes de interface reutilizáveis
+│   ├── components/shell/         estrutura de navegação
+│   ├── screens/                  telas do protótipo
+│   ├── data/                     tipos das cartas e adaptador de ilustrações
+│   ├── data/examples/            dados de EXEMPLO — NÃO OFICIAIS
+│   └── hooks/                    movimento reduzido, inclinação 3D
+└── tests/                        testes (Vitest)
+```
+
+- `cards/` continua reservado a cartas oficiais aprovadas; dados de exemplo ficam em `src/data/examples/`.
+- O motor de regras terá pasta própria (`src/rules/`) quando as regras forem trazidas ao repositório (GDD-12).
+
+### Dependências
+
+| Pacote | Tipo | Motivo |
+|---|---|---|
+| `react`, `react-dom` | produção | Interface (ARQ-03) |
+| `vite`, `@vitejs/plugin-react` | desenvolvimento | Servidor e build |
+| `typescript`, `@types/react`, `@types/react-dom` | desenvolvimento | Tipagem |
+| `vitest` | desenvolvimento | Testes |
+
+Nenhuma outra dependência sem aprovação.
 
 ---
 
@@ -122,17 +172,20 @@ Aprovação: data e diretor
 ## Registro de decisões
 
 ### Aprovadas
-- Nenhuma decisão técnica aprovada.
+- **ARQ-01** `[APROVADO]` (parcial) Motor de regras separado da apresentação; animações não alteram a lógica; dados das cartas, ilustrações, componentes, estilos por elemento/raridade, animações e regras ficam separados. — 2026-12-14, diretor. Determinismo e rastreabilidade continuam em avaliação (ARQ-01b).
+- **ARQ-02** `[APROVADO]` TypeScript. — 2026-12-14, diretor.
+- **ARQ-03** `[APROVADO]` React + Vite para design system e protótipos, mantendo compatibilidade com uma possível migração para Next.js. Plataforma definitiva continua pendente (ARQ-03b). — 2026-12-14, diretor.
+- **ARQ-05** `[APROVADO]` Cartas montadas por componentes a partir de dados + ilustração independente. — 2026-12-14, diretor.
+- **ARQ-12** `[APROVADO]` Fontes hospedadas no projeto com licença OFL. — 2026-12-14, diretor.
 
 ### Em avaliação
-- **ARQ-01** `[EM AVALIAÇÃO]` Princípios da seção 2 (fonte única, motor separado, rastreabilidade, determinismo, versionamento).
+- **ARQ-01b** `[EM AVALIAÇÃO]` Determinismo das partidas e rastreabilidade das regras no código.
 - **ARQ-06** `[EM AVALIAÇÃO]` Pasta `cards/` contém **dados** das cartas; imagens ficam em `assets/` e são referenciadas pelos dados.
+- **ARQ-13** `[EM AVALIAÇÃO]` Identificadores de código em inglês e textos de interface em português (relacionado a PROC-10).
 
 ### Pendentes
-- **ARQ-02** `[PENDENTE]` Linguagem principal.
-- **ARQ-03** `[PENDENTE]` Tecnologia do cliente digital e plataformas alvo.
-- **ARQ-04** `[PENDENTE]` Formato dos arquivos de carta.
-- **ARQ-05** `[PENDENTE]` Estratégia de geração visual das cartas.
+- **ARQ-03b** `[PENDENTE]` Plataforma e framework da aplicação definitiva (Next.js é candidato).
+- **ARQ-04** `[PENDENTE]` Formato dos arquivos de carta oficiais em `cards/` (o protótipo usa tipos TypeScript).
 - **ARQ-07** `[PENDENTE]` Necessidade de servidor, contas e partidas online.
 - **ARQ-08** `[PENDENTE]` Estratégia de armazenamento de arquivos grandes (ilustrações em alta resolução no Git vs. armazenamento externo).
 
